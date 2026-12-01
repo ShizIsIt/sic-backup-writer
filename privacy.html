@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIC backup writer: Privacy policy</title>
+<style>
+  :root { --fg: #1b1f23; --bg: #ffffff; --muted: #57606a; --link: #0b57d0; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e6edf3; --bg: #0d1117; --muted: #8b949e; --link: #6ea8fe; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1rem; }
+  h1 { font-size: 1.8rem; margin: 0 0 0.5rem; }
+  h2 { font-size: 1.15rem; margin: 1.8rem 0 0.4rem; }
+  .muted { color: var(--muted); font-size: 0.9rem; }
+  a { color: var(--link); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="muted">SIC backup writer. Effective 1 December 2026.</p>
+
+  <h2>Who uses it</h2>
+  <p>SIC backup writer is a private backup tool used by one person, its operator, for the operator's own data. It is not offered to the public. No other person's Google account is connected to it.</p>
+
+  <h2>What Google data it accesses</h2>
+  <p>It requests a single Google API scope, <code>https://www.googleapis.com/auth/drive.file</code>. With it, the tool can create files in the operator's Google Drive and see, update or delete only the files it created itself. It cannot see, read or change any other file in the Drive. It does not request access to the operator's profile, contacts, e-mail, calendar or any other Google service.</p>
+
+  <h2>How the data is used</h2>
+  <p>The tool uploads backup files that were encrypted on the operator's own system before upload, checks that each upload is complete, and removes its own old backup files according to the operator's retention schedule. That is its only purpose. The encryption keys needed to read the backups are kept offline by the operator; they are never sent to Google or stored by this tool.</p>
+
+  <h2>Storage and security</h2>
+  <p>The backup files are stored only in the operator's own Google Drive. The authorization token Google issues to the tool is stored only on the operator's own system, readable only by the account that runs the backup, and is never published, logged or shared.</p>
+
+  <h2>Sharing</h2>
+  <p>No data obtained through Google APIs is sold, shared with or transferred to any third party, used for advertising, or used to train any model. Nobody other than the operator has access to it.</p>
+
+  <h2>Retention and deletion</h2>
+  <p>Backup files are kept according to the operator's retention schedule and are then deleted. The operator can revoke the tool's access at any time in the Google Account under "Third-party apps &amp; services"; after that the tool can no longer access the Drive, and the files it created can be deleted by the operator.</p>
+
+  <h2>Google API Services User Data Policy</h2>
+  <p>SIC backup writer's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy changes, the new version is published on this page with a new effective date. Questions: open an issue at <a href="https://github.com/ShizIsIt/sic-backup-writer/issues">github.com/ShizIsIt/sic-backup-writer</a>.</p>
+
+  <p><a href="index.html">Home</a></p>
+</main>
+</body>
+</html>

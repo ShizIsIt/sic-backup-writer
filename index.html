@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIC backup writer</title>
+<style>
+  :root { --fg: #1b1f23; --bg: #ffffff; --muted: #57606a; --link: #0b57d0; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e6edf3; --bg: #0d1117; --muted: #8b949e; --link: #6ea8fe; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1rem; }
+  h1 { font-size: 1.8rem; margin: 0 0 1rem; }
+  p, li { color: var(--fg); }
+  .muted { color: var(--muted); font-size: 0.9rem; }
+  a { color: var(--link); }
+</style>
+</head>
+<body>
+<main>
+  <h1>SIC backup writer</h1>
+  <p>SIC backup writer is a private, single-user backup tool. Its only user is the person who operates it. It is not offered to the public, and nobody else can sign in to it.</p>
+  <p>It copies the operator's own data, already encrypted on the operator's own system, into the operator's own Google Drive, so that the data can be recovered after a loss.</p>
+  <ul>
+    <li>It requests one Google permission only: <code>drive.file</code>, which lets it see and manage only the files it creates itself. It cannot read any other file in the Drive.</li>
+    <li>Everything it uploads is encrypted before it leaves the operator's system. The keys to read it are kept offline by the operator and are never sent to Google or to this tool.</li>
+    <li>It has no other users, no advertising, no analytics and no third-party data sharing.</li>
+  </ul>
+  <p><a href="privacy.html">Privacy policy</a></p>
+  <p class="muted">Contact: open an issue at <a href="https://github.com/ShizIsIt/sic-backup-writer/issues">github.com/ShizIsIt/sic-backup-writer</a>.</p>
+</main>
+</body>
+</html>
